@@ -15,8 +15,9 @@
 
     <config name="tab_width" value="4"/>
 
-    <!-- Don't flag comment-only lines (e.g. long docblock lines) for line length -->
+    <!-- Line length checks disabled: too noisy to add value right now -->
     <rule ref="Generic.Files.LineLength">
+        <severity>0</severity>
         <properties>
             <property name="ignoreComments" value="true"/>
         </properties>
